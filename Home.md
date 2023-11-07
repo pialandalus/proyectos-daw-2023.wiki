@@ -1,4 +1,4 @@
-# Normativa del proyecto
+# Normativa del proyecto - TODO
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
   - **Aplicación Web**. Se debe desarrollar y desplegar una aplicación web donde se demuestren todos los conocimientos adquiridos a lo largo de los dos cursos. Para ello deberá cunplir los requisitos exigidos a continuación en función de cada módulo
@@ -17,24 +17,29 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto antes del día **4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada tanto en el Back-End como en el Front-end, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAW al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
+Un anteproyecto es un documento que permite definir y planificar un proyecto.  Este deberá tratar al menos los siguientes puntos: 
+* Descripción del proyecto. ¿Qué necesidad busca cumplir? ¿A qué tipo de usuarios está enfocada?  ¿Cuáles son las funciones principales de la aplicación Web? 
+* Tecnologías empleadas. ¿Qué tecnología o herramientas necesitas para la realización de tu proyecto?  Se debe indicar la tecnología utilizada en el Back-end, el Front-end, despliegue, etc. 
+* Definición de los objetivos del proyecto.
+* Análisis DAFO (Debilidades, Amenazas, Fortalezas y Oportunidades).
+* Temporización del proyecto. Esquema Gantt. Ordenar temporalmente los objetivos. Aquí debes tener en cuenta la fecha en la que quieres presentar tu proyecto (1º, 2º o 3º trimestre).
 
-* Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAW de este curso.
-* En el README de dicho repositorio se especificará la temática, tecnología, objetivos, etc.
+**FECHA LIMITE:** 1 de diciembre
 
-# Revisión (checkpoint)
+# Revisión (checkpoint) 
 
-Antes del **viernes, 12 de mayo**, los alumnos que estén desarrollando su proyecto final de ciclo, deberán subir obligatoriamente a GITHUB una primera versión funcional del proyecto, además de:
+Antes de la presentación del proyecto, el alumnado deberá:
+* Subir a GITHUB una primera versión funcional del código del proyecto.
+* La memoria del proyecto.
+* Una presentación.
+* Un video de 5-10 minutos subido a Youtube mostrando las principales funcionalidades del proyecto.
 
-* Código actualizado.
-* Histórico de cambios, bibliografía, etc., en el `README.md`
-* Vídeo explicativo, de no más de 5 minutos, donde se comente qué características de la aplicación se han desarrollado hasta la fecha, y qué queda por completar.
+# Defensa del proyecto
 
-# Otros aspectos a tener en cuenta
+La defensa del proyecto es un acto formal que se puede realizar al final del primero, segundo o tercer trimestre. Esta defensa tendrá una duración de 45 minutos, dividida en 30 minutos para la exposición del proyecto y 15 minutos para preguntas/resolución de dudas.
+
+Se deberá enseñar una demostración práctica (demo) de la aplicación web en funcionamiento.
+
+# Otros aspectos a tener en cuenta - TODO
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
-
-
-* Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
-
-* Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.

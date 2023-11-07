@@ -24,11 +24,11 @@ Un anteproyecto es un documento que permite definir y planificar un proyecto.  E
 * Análisis DAFO (Debilidades, Amenazas, Fortalezas y Oportunidades).
 * Temporización del proyecto. Esquema Gantt. Ordenar temporalmente los objetivos. Aquí debes tener en cuenta la fecha en la que quieres presentar tu proyecto (1º, 2º o 3º trimestre).
 
-**FECHA LIMITE:** 1 de diciembre
+**FECHA LIMITE:** 1 de diciembre (para primer trimestre).
 
 # Revisión (checkpoint) 
 
-Antes de la presentación del proyecto, el alumnado deberá:
+Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
 * Subir a GITHUB una primera versión funcional del código del proyecto.
 * La memoria del proyecto.
 * Una presentación.
@@ -40,6 +40,6 @@ La defensa del proyecto es un acto formal que se puede realizar al final del pri
 
 Se deberá enseñar una demostración práctica (demo) de la aplicación web en funcionamiento.
 
-# Otros aspectos a tener en cuenta - TODO
+# Otros aspectos a tener en cuenta - (En construcción...)
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.

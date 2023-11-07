@@ -1,4 +1,3 @@
-<div class=text-justify>
 # Normativa del proyecto - (En revisión...)
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:

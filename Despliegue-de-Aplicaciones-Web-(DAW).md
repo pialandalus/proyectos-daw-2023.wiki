@@ -1,4 +1,4 @@
-<img src="https://adaits.es/files/2017/09/amazonaws-1.png" width="100" height="100" alt = "Enlace a DAW" />
+<img src="https://adaits.es/files/2017/09/amazonaws-1.png" width="200" alt = "Enlace a DAW" />
 
 Para la superación del módulo de Despiegues el estudiante deberá realizar los siguientes apartados:
 

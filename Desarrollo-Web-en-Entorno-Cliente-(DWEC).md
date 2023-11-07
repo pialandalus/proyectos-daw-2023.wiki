@@ -1,3 +1,6 @@
+# En construcción...
+
+
 ## Visto en clase
 
 En el apartado de JavaScript, concretamente su version EcmaScript 6, hemos visto cosas interesantes, tales como:

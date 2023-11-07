@@ -1,4 +1,4 @@
-# Normativa del proyecto - TODO
+# Normativa del proyecto - (En revisión...)
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
   - **Aplicación Web**. Se debe desarrollar y desplegar una aplicación web donde se demuestren todos los conocimientos adquiridos a lo largo de los dos cursos. Para ello deberá cunplir los requisitos exigidos a continuación en función de cada módulo

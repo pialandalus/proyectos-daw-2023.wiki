@@ -1,4 +1,4 @@
-# Normativa del proyecto - (En revisión...)
+# Normativa del proyecto 
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
   - **Aplicación Web**. Se debe desarrollar y desplegar una aplicación web donde se demuestren todos los conocimientos adquiridos a lo largo de los dos cursos. Para ello deberá cunplir los requisitos exigidos a continuación en función de cada módulo
@@ -60,7 +60,7 @@ Se deberá enseñar una demostración práctica (demo) de la aplicación web en 
   * Al menos una semana antes de la defensa del proyecto, el alumno debe haber entregado el proyecto completo, así como el material de apoyo para su defensa, a su tutor.
   * Si esta última entrega no se realiza en dicho plazo, el proyecto no será evaluado.
 
-# Otros aspectos a tener en cuenta - (En construcción...)
+# Otros aspectos a tener en cuenta
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 

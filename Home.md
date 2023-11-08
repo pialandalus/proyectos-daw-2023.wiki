@@ -40,10 +40,6 @@ La defensa del proyecto es un acto formal que se puede realizar al final del pri
 
 Se deberá enseñar una demostración práctica (demo) de la aplicación web en funcionamiento.
 
-# Otros aspectos a tener en cuenta - (En construcción...)
-
-* Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
-
 # Criterios de evaluación
 
 - Exposición (40%):
@@ -64,5 +60,7 @@ Se deberá enseñar una demostración práctica (demo) de la aplicación web en 
   * Al menos una semana antes de la defensa del proyecto, el alumno debe haber entregado el proyecto completo, así como el material de apoyo para su defensa, a su tutor.
   * Si esta última entrega no se realiza en dicho plazo, el proyecto no será evaluado.
 
+# Otros aspectos a tener en cuenta - (En construcción...)
 
+* Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 

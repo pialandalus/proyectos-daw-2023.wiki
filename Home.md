@@ -47,16 +47,16 @@ Se deberá enseñar una demostración práctica (demo) de la aplicación web en 
 # Criterios de evaluación
 
 - Exposición (40%):
-  1. Demostración Práctica 8%
-  2. Claridad Exposición 8%
-  3. Atención a dudas 8%
-  4. Material apoyo presentación 8%
-  5. Adecuación a tiempo para exposición (30 min) 8%
+  * Demostración Práctica 8%
+  * Claridad Exposición 8%
+  * Atención a dudas 8%
+  * Material apoyo presentación 8%
+  * Adecuación a tiempo para exposición (30 min) 8%
 - Documentación del proyecto (40%) 40 páginas mínimo
-  1. Contenido 12%
-  2. Aplicación práctica, ejemplos de uso 12%
-  3. Calidad presentación (índice, formato, bibliografía referencias) 8%
-  4. Extensión o profundidad conceptos 8%
+  * Contenido 12%
+  * Aplicación práctica, ejemplos de uso 12%
+  * Calidad presentación (índice, formato, bibliografía referencias) 8%
+  * Extensión o profundidad conceptos 8%
 - Entregas establecidas (20%):
   * El alumno deberá realizar una primera entrega antes del 1 de noviembre con una descripción del proyecto, las tecnologías a utilizar y una posible planificación temporal de su proyecto.
   * Para que el proyecto pueda ser evaluado el tutor debe haber dado el visto bueno a esta primera entrega.

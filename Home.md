@@ -34,12 +34,6 @@ Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
 * Una presentación.
 * Un video de 5-10 minutos subido a Youtube mostrando las principales funcionalidades del proyecto.
 
-# Defensa del proyecto
-
-La defensa del proyecto es un acto formal que se puede realizar al final del primero, segundo o tercer trimestre. Esta defensa tendrá una duración de 45 minutos, dividida en 30 minutos para la exposición del proyecto y 15 minutos para preguntas/resolución de dudas.
-
-Se deberá enseñar una demostración práctica (demo) de la aplicación web en funcionamiento.
-
 # Criterios de evaluación
 
 **Exposición (40%):**

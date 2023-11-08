@@ -1,2 +1,2 @@
-<img src="img/LogoIESAlndalus.png">
+<img src="img/eie.png">
 

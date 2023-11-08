@@ -43,3 +43,27 @@ Se deberá enseñar una demostración práctica (demo) de la aplicación web en 
 # Otros aspectos a tener en cuenta - (En construcción...)
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
+
+# Criterios de evaluación
+
+- Exposición (40%):
+  1. Demostración Práctica 8%
+  2. Claridad Exposición 8%
+  3. Atención a dudas 8%
+  4. Material apoyo presentación 8%
+  5. Adecuación a tiempo para exposición (30 min) 8%
+- Documentación del proyecto (40%) 40 páginas mínimo
+  1. Contenido 12%
+  2. Aplicación práctica, ejemplos de uso 12%
+  3. Calidad presentación (índice, formato, bibliografía referencias) 8%
+  4. Extensión o profundidad conceptos 8%
+- Entregas establecidas (20%)
+  Cumplimiento de las entregas planteadas por el equipo educativo (20%):
+  ◦ El alumno deberá realizar una primera entrega antes del 1 de noviembre con una descripción del proyecto, las tecnologías a utilizar y una posible planificación temporal de su proyecto.
+  ◦ Para que el proyecto pueda ser evaluado el tutor debe haber dado el visto bueno a esta primera entrega.
+  ◦ Como mínimo cada tres semanas el alumno debe reunirse con su tutor y entregarle o presentarle avances significativos en su proyecto.
+  ◦ Al menos una semana antes de la defensa del proyecto, el alumno debe haber entregado el proyecto completo, así como el material de apoyo para su defensa, a su tutor.
+  ◦ Si esta última entrega no se realiza en dicho plazo, el proyecto no será evaluado.
+
+
+

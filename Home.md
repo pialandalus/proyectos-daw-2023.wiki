@@ -57,8 +57,7 @@ Se deberá enseñar una demostración práctica (demo) de la aplicación web en 
   2. Aplicación práctica, ejemplos de uso 12%
   3. Calidad presentación (índice, formato, bibliografía referencias) 8%
   4. Extensión o profundidad conceptos 8%
-- Entregas establecidas (20%)
-  - Cumplimiento de las entregas planteadas por el equipo educativo (20%):
+- Entregas establecidas (20%):
   * El alumno deberá realizar una primera entrega antes del 1 de noviembre con una descripción del proyecto, las tecnologías a utilizar y una posible planificación temporal de su proyecto.
   * Para que el proyecto pueda ser evaluado el tutor debe haber dado el visto bueno a esta primera entrega.
   * Como mínimo cada tres semanas el alumno debe reunirse con su tutor y entregarle o presentarle avances significativos en su proyecto.

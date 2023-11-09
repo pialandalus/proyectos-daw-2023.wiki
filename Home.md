@@ -26,6 +26,10 @@ Un anteproyecto es un documento que permite definir y planificar un proyecto.  E
 
 **FECHA LIMITE:** 1 de diciembre (para primer trimestre).
 
+# Memoria
+
+Índice con los puntos que tiene que tener. (hacer).
+
 # Revisión (checkpoint) 
 
 Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
@@ -58,5 +62,4 @@ Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
 
 # Otros aspectos a tener en cuenta
 
-* Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 

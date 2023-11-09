@@ -5,7 +5,7 @@
   - **Landing page de la aplicación realizada**. Los requisitos se detallan en la página del módulo [Desarrollo de Interfaces](https://github.com/pialandalus/proyectos-daw-2023/wiki/Dise%C3%B1o-de-Interfaces-Web-(DIW))
   - La aplicación debe contar con una **parte de administración o gestión** a la que solo se puede acceder mediante el rol correspondiente. Por ejemplo, si la aplicación que se hace es un planificador de bodas, debe haber también una parte de administración para poder gestionar el contenido: banquetes, regalos, etc.  
   
-* Es obligatorio subir el proyecto a **GitHub**. El repositorio debe contener lo siguiente:
+* Una vez terminado el proyecto es obligatorio subir el proyecto a **GitHub**. El repositorio debe contener lo siguiente:
   * Código fuente de la aplicación
   * Título
   * Descripción

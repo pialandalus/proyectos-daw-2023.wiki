@@ -26,7 +26,7 @@ Un anteproyecto es un documento que permite definir y planificar un proyecto.  E
 
 **FECHA LIMITE:** 1 de diciembre (para primer trimestre).
 
-# Memoria
+# Memoria final
 
 Índice con los puntos que tiene que tener. (hacer).
 

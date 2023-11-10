@@ -31,8 +31,6 @@ Un anteproyecto es un documento que permite definir y planificar un proyecto.  E
 
 # Memoria final
 
-Índice con los puntos que tiene que tener. (hacer).
-
 [Ejemplo de índice para elaborar la memoria final.](https://github.com/pialandalus/proyectos-daw-2023/blob/main/indiceproyecto1.pdf)
 
 # Revisión (checkpoint) 

@@ -1,7 +1,7 @@
 ## Requisitos básicos
 
-*Utilización de una base de datos donde intervengan dos o más tablas. Inserción, modificación, lectura y borrado de registros.
-*Control de accesos. Autentificación (Login). Secciones con diferentes niveles de acceso. 
+* Utilización de una base de datos donde intervengan dos o más tablas. Inserción, modificación, lectura y borrado de registros.
+* Control de accesos. Autentificación (Login). Secciones con diferentes niveles de acceso. 
 
 ## Requisitos opcionales
 

@@ -5,6 +5,6 @@
 
 ## Requisitos opcionales
 
- *Uso de framework de desarrollo (Laravel o similar).
- *Uso de conexiones AJAX.
- *Uso de APIs de terceros.
+* Uso de framework de desarrollo (Laravel o similar).
+* Uso de conexiones AJAX.
+* Uso de APIs de terceros.

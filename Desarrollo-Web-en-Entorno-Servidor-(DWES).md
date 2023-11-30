@@ -9,4 +9,4 @@
 * Uso de conexiones AJAX.
 * Uso de APIs de terceros.
 
-<img src="https://images.app.goo.gl/aMTYSC7vRFKfPJzo6" width="200" alt = "Enlace a DAW" />
+<img src="https://commons.wikimedia.org/wiki/File:Laravel.svg#/media/Archivo:Laravel.svg" width="200" alt = "Enlace a DAW" />

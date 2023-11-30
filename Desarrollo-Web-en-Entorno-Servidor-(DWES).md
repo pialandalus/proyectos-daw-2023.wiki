@@ -9,4 +9,4 @@
 * Uso de conexiones AJAX.
 * Uso de APIs de terceros.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg" width="200" alt = "Enlace a DAW" />
+<img src="https://www.littleoak.com.br/wp-content/uploads/2023/01/featured-laravel-logo.png" width="200" />

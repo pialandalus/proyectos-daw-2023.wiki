@@ -19,8 +19,8 @@
 # Anteproyecto
 Un anteproyecto es un documento que permite definir y planificar un proyecto.  Este deberá tratar al menos los siguientes puntos: 
 * Descripción del proyecto. ¿Qué necesidad busca cumplir? ¿A qué tipo de usuarios está enfocada?  ¿Cuáles son las funciones principales de la aplicación Web? 
-* Tecnologías empleadas. ¿Qué tecnología o herramientas necesitas para la realización de tu proyecto?  Se debe indicar la tecnología utilizada en el Back-end, el Front-end, despliegue, etc. 
-* Definición de los objetivos del proyecto.
+* Tecnologías empleadas. ¿Qué tecnología o herramientas necesitas para la realización de tu proyecto?  Se debe indicar la tecnología utilizada en el Back-end, el Front-end, despliegue, etc. Para eso os fijaréis en los requisitos (a la derecha de esta web) de cada módulo. Esto es obligatorio.
+* Definición de los objetivos del proyecto. Basados en los puntos anteriores.
 * Análisis DAFO (Debilidades, Amenazas, Fortalezas y Oportunidades).
 * Temporización del proyecto. Esquema Gantt. Ordenar temporalmente los objetivos. Aquí debes tener en cuenta la fecha en la que quieres presentar tu proyecto (1º, 2º o 3º trimestre).
 
@@ -39,7 +39,7 @@ Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
 * Subir a **GitHub** una primera versión funcional del código del proyecto.
 * La memoria del proyecto.
 * Una presentación.
-* Un video de 5-10 minutos subido a Youtube mostrando las principales funcionalidades del proyecto.
+* Un video de 5 minutos subido a Youtube mostrando las principales funcionalidades del proyecto.
 
 # Criterios de evaluación
 

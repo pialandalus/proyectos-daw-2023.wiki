@@ -57,7 +57,7 @@ Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
   * Extensión o profundidad conceptos 8%
 
 **Entregas establecidas (20%):**
-  * El alumno deberá realizar una primera entrega antes del 1 de noviembre con una descripción del proyecto, las tecnologías a utilizar y una posible planificación temporal de su proyecto.
+  * El alumno deberá realizar una primera entrega antes del 1 de diciembre con una descripción del proyecto, las tecnologías a utilizar y una posible planificación temporal de su proyecto (Anteproyecto).
   * Para que el proyecto pueda ser evaluado el tutor debe haber dado el visto bueno a esta primera entrega.
   * Como mínimo cada tres semanas el alumno debe reunirse con su tutor y entregarle o presentarle avances significativos en su proyecto.
   * Al menos una semana antes de la defensa del proyecto, el alumno debe haber entregado el proyecto completo, así como el material de apoyo para su defensa, a su tutor.

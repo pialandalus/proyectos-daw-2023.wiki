@@ -36,7 +36,7 @@ Un anteproyecto es un documento que permite definir y planificar un proyecto.  E
 # Revisión (checkpoint) 
 
 Antes de la defensa del proyecto ante el profesorado, el alumnado deberá:
-* Subir a GITHUB una primera versión funcional del código del proyecto.
+* Subir a **GitHub** una primera versión funcional del código del proyecto.
 * La memoria del proyecto.
 * Una presentación.
 * Un video de 5-10 minutos subido a Youtube mostrando las principales funcionalidades del proyecto.

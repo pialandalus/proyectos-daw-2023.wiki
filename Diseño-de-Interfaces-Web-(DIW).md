@@ -1,18 +1,18 @@
-## Requisitos mínimos
+# Requisitos mínimos
 
 * La web debe ser _responsive_, es decir, debe verse adecuadamente tanto en dispositivos móviles como en equipos de sobre mesa.
 * La web debe tener una _landing page_ en la que se presente el proyecto.
 * Diseña un logo vectorial para tu Web utilizando herramientas como [inkscape](https://inkscape.org/).
 * Se debe realizar un mock-up de las principales páginas de la web. Para ello se pueden utilizar herramientas como [figma ](https://www.figma.com/) o [whimsical ](https://whimsical.com/).
 
-## Mock-up
+# Mock-up
 
 * Selecciona una paleta de colores. Asegúrate que hay contraste entre fondo y textos, se debe seguir el estandar de WCAG 2.1.
 * Selecciona una tipografía y una paleta de iconos.
 * Se debe diseñar el mock-up para una resolución en dispositivos móviles de 360 x 640 y en dispositivos de sobremesa de 1920 x 1080.
 * En el Mock-up se deben indicar los elementos que serán interactivos.
 
-## Recomendaciones/Ampliación
+# Recomendaciones/Ampliación
 * Se puede hacer uso de Framework tipo Bootstrap, Tailwind CSS, Materialize, UIKit. No te olvides de las Media Queries, FlexBox y Grid layout.
 * Utiliza animaciones CSS. Se puede hacer uso de herramientas como https://animista.net/.
 * Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG.

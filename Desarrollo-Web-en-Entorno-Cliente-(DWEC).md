@@ -1,25 +1,12 @@
-# En construcción...
+# Requerimientos mínimos:
+* Se debe realizar la gestión de eventos de la Web con JavaScript.
+* Se deben diseñar/implementar elementos interactivos mediante la manipulación del DOM.
+* Los formularios deben ser validados en el lado cliente y no permitir enviarlos hasta que toda la información esté correcta.
+* Se debe documental el código.
+* Se debe realizar control de versiones del código del proyecto, por ejemplo, mediante [Github](https://github.com/).
 
-
-## Visto en clase
-
-En el apartado de JavaScript, concretamente su version EcmaScript 6, hemos visto cosas interesantes, tales como:
-- Separación del código .js de .html
-- Tratamiento de eventos
-- Funciones arrow
-- Drag and drop
-- Almacenamiento con cookies y aún mejor con Local/StorageSession
-- SlideShow
-- Trabajo con ficheros y BBDD en el lado del servidor
-- Peticiones asincronas a la BBDD con Ajax
-- JQuery para facilitar el código,  y no menos importante
-- Representación gráfica con la librería Chart.js
-
-###  Requerimientos mínimos:
-- Librería JQuery, para simplificar la tarea de programar en JavaScript y añadir interactividad al sitio web.
-- La técnica Ajax para permitir un diseño asíncrono del sitio web.
-###  Requerimientos añadidos:
-- Si en el sitio web existe la función de eliminar, mover, intercambiar, etc... objetos, hacer uso de una implementación 'drag and drop'
-- Si en el sitio web existe la necesidad de representar datos mediante gráficas, hacer uso de la librería 'Chart.js'
-
-Si el alumn@, considera cualquier otra funcionalidad adicional y esta es implementada satisfactoriamente, se considerará positivamente.
+# Recomendaciones/ampliación
+* Si la web debe cargar y guardar información utilizando AJAX, se valorará positivamente el uso de [Axios](https://axios-http.com/es/docs/intro).
+* Se valorará positivamente el uso de _frameworks _de desarrollo como [React](https://es.react.dev/), [Angular ](https://angular.io/) o [Vue.js](https://vuejs.org/).
+* Se valorará positivamente el uso de [TypeScript](https://www.typescriptlang.org/).
+* Se valorará positivamente el uso de las nuevas funcionalidades de ECMAScript.

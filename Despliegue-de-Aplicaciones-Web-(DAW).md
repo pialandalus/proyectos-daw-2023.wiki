@@ -3,11 +3,11 @@
 
 <img src="https://adaits.es/files/2017/09/amazonaws-1.png" width="200" alt = "Enlace a DAW" />
 
-Para la superación del módulo de Despiegues el estudiante deberá realizar los siguientes apartados:
+Para la superación del módulo de Despliegues el estudiante deberá realizar los siguientes apartados:
 
 ### Desplegar la aplicación en la nube
 
-La aplicación web deberá ser accesible desde internet, es decir, no podrá estar desplegada en maquinas locales
+La aplicación web deberá ser accesible desde internet, es decir, no podrá estar desplegada en maquinas locales.
 
 ### Asignar un dominio
 

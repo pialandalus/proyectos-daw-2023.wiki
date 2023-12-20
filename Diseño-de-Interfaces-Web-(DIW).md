@@ -15,4 +15,5 @@
 # Recomendaciones/Ampliación
 * Se puede hacer uso de Framework tipo Bootstrap, Tailwind CSS, Materialize, UIKit. No te olvides de las Media Queries, FlexBox y Grid layout.
 * Utiliza animaciones CSS. Se puede hacer uso de herramientas como https://animista.net/.
-* Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG.
+* Se valorará positivamente el uso de librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG.
+* Se valorará positivamente el uso de preprocesadores CSS como SASS.

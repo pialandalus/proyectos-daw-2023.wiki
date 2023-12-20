@@ -1,6 +1,6 @@
 # Requisitos mínimos
 
-* La web debe ser _responsive_, es decir, debe verse adecuadamente tanto en dispositivos móviles como en equipos de sobre mesa.
+* La web debe ser _responsive_, es decir, debe verse adecuadamente tanto en dispositivos móviles como en equipos de sobremesa.
 * La web debe tener una _landing page_ en la que se presente el proyecto.
 * Diseña un logo vectorial para tu Web utilizando herramientas como [inkscape](https://inkscape.org/).
 * Se debe realizar un mock-up de las principales páginas de la web. Para ello se pueden utilizar herramientas como [figma](https://www.figma.com/) o [whimsical](https://whimsical.com/).

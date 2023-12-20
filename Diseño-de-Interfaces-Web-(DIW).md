@@ -2,7 +2,7 @@
 
 * La web debe ser _responsive_, es decir, debe verse adecuadamente tanto en dispositivos móviles como en equipos de sobre mesa.
 * La web debe tener una _landing page_ en la que se presente el proyecto.
-* Diseña un logo vectorial para tu Web utilizando herramientas como inkscape.
+* Diseña un logo vectorial para tu Web utilizando herramientas como [inkscape](https://inkscape.org/).
 * Se debe realizar un mock-up de las principales páginas de la web. Para ello se pueden utilizar herramientas como [figma ](https://www.figma.com/) o [whimsical ](https://whimsical.com/).
 
 ## Mock-up
@@ -15,4 +15,4 @@
 ## Recomendaciones/Ampliación
 * Se puede hacer uso de Framework tipo Bootstrap, Tailwind CSS, Materialize, UIKit. No te olvides de las Media Queries, FlexBox y Grid layout.
 * Utiliza animaciones CSS. Se puede hacer uso de herramientas como https://animista.net/.
-* Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG. 
+* Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG.

@@ -2,7 +2,7 @@
 * Se debe realizar la gestión de eventos de la Web con JavaScript.
 * Se deben diseñar/implementar elementos interactivos mediante la manipulación del DOM.
 * Los formularios deben ser validados en el lado cliente y no permitir enviarlos hasta que toda la información esté correcta.
-* Se debe documental el código.
+* Se debe documentar el código.
 * Se debe realizar control de versiones del código del proyecto, por ejemplo, mediante [Github](https://github.com/).
 
 # Recomendaciones/ampliación
